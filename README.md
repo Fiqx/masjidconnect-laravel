@@ -10,10 +10,10 @@
 
 | No. | Name | Matric No. |
 |-----|------|-----------|
-| 1 | Muhammad Afiq Haikal Bin Zuhaimi | 2515423 |
-| 2 | *(Member 2 name)* | *(Matric No.)* |
-| 3 | *(Member 3 name)* | *(Matric No.)* |
-| 4 | *(Member 4 name)* | *(Matric No.)* |
+| 1 | Muhammad Fahim Bin Fauzan | 2514765 |
+| 2 | Muhammad Afiq Haikal Bin Zuhaimi | 2515423 |
+| 3 | Muhammad Iman Daniel Bin Abu Daud | 2428917 |
+| 4 | Muhammad Hafiz Bin Abd Razak | 2517103 |
 
 ## b) Project Title
 
